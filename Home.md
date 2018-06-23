@@ -6,7 +6,7 @@ The web lacks of custom ROMs for this device, porting is also problematic, so le
 (The similar device TB3-710I has a different chipset, not mt8127 from MediaTek. However, an earlier version Tab2A710F has also mt8127. And there is also a custom cm-12.1 ROM for that: <URL...>.)
 The target is a Cyanogenmod-12.1 (~ Lollipop 5.1)
 
-1. Set up a build environment (under linux).
+1. [Set up a build environment](https://github.com/szazs89/device_lenovo_TB3_710F/wiki/BuildEnvironment) (under linux).
 2. Obtain Cyanogenmod-12.1 source from github.
 3. Obtain device specific part for the build (create appropriate `.repo/local_manifests/TB3_710F_manifest.xml`).
 4. Obtain proprietary files for the device (from github or from the device itself with `adb pull`)
