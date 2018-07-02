@@ -8,7 +8,7 @@ The target is a Cyanogenmod-12.1 (~ Lollipop 5.1)
 
 1. [Set up a build environment](https://github.com/szazs89/device_lenovo_TB3_710F/wiki/BuildEnvironment) (under linux).
 2. Obtain Cyanogenmod-12.1 source from github.
-3. Obtain device specific part for the build (create appropriate `.repo/local_manifests/TB3_710F_manifest.xml`).
-4. Obtain proprietary files for the device (from github or from the device itself with `adb pull`)
-5. Make modifications to BoardConfig.mk or device_*mk, etc.
+3. [Obtain device specific part](https://github.com/szazs89/device_lenovo_TB3_710F/wiki/DeviceSpecificStuff) for the build (create appropriate `.repo/local_manifests/TB3_710F_manifest.xml`).
+4. [Obtain proprietary files](https://github.com/szazs89/device_lenovo_TB3_710F/wiki/DeviceSpecificStuff) for the device (from github or from the device itself with `adb pull`)
+5. Make modifications to BoardConfig.mk or device_*mk, etc. (if the build needs it)
 6. Build the ROM.
