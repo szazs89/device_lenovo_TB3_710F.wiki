@@ -1,4 +1,4 @@
-# Welcome to the device_lenovo_TB3_710F wiki!
+# Welcome to TB3_710F wiki!
 This wiki contains some useful things about building your custom ROM.
 The target device is a Lenovo TAB3 7 ESSENTIAL (TB3-710F) tablet with wifi & gps only (no SIM card) and a Lollipop 5.0 stock rom (URL to the latest: ...)
 
