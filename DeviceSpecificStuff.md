@@ -19,3 +19,9 @@ It can be obtained by "hand" from the building root:
 * build a ROM without blobs (empty `vendor/lenovo/TB3_710F` dir, or cleaned `*mk` files and `proprietary` dir);
 * compare the files in `out/target/product/TB3_710F/system` with the extracted `TB3_710F-blobs.tgz`: which are missing from the built `system` those will be the really necessary proprietary files - put them into `vendor/lenovo/TB3_710F/proprietary` and modify `Android.mk` and `TB3_710F-vendor-blobs.mk` accordingly;
 * (optional :-) upload `vendor/lenovo/TB3_710F` to github... -- still pending)
+
+## roomservice.xml
+You can put the repos above into the `.repo/local_manifests/roomservice.xml` file. For this repo it can be downloaded as follows:
+> curl https://raw.githubusercontent.com/szazs89/device_lenovo_TB3_710F/master/roomservice.xml > .repo/local_manifests/roomservice.xml
+
+(or just click on the link :-) )
